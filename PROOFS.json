@@ -1,0 +1,188 @@
+{
+  "network": "StudioNet",
+  "source_commit": "1f30094b5b2232ac6c3ba2188215d715af5d95f9",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x475Ac102c8721388657B9dB32D8E9BD58d144746",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x845e3c88a2cd3a2b085498e9b11867fe45348b579c16f0d7abc67ca18441b5b8",
+      "receipt": {
+        "hash": "0x845e3c88a2cd3a2b085498e9b11867fe45348b579c16f0d7abc67ca18441b5b8",
+        "address": "0xBA5b3c1FE89Ba88EC1a7a5d0E08C347F239F59BA",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 4,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "cards",
+      "signer": "0x475Ac102c8721388657B9dB32D8E9BD58d144746",
+      "nonce": "0x1",
+      "functionName": "build",
+      "args": [
+        "Starling-spell/perfect-catalog-table/1f30094b5b2232ac6c3ba2188215d715af5d95f9/fixtures/cards.json",
+        "06ee21fd1381234a10c052ac081c2e6114f6ff7f5268e9774f0bc7e7d9741012"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x5b82d9119b00b894a0ed819c06ee5c767c8a48a2682f065304b322b7e310c265",
+      "receipt": {
+        "hash": "0x5b82d9119b00b894a0ed819c06ee5c767c8a48a2682f065304b322b7e310c265",
+        "address": "0xBA5b3c1FE89Ba88EC1a7a5d0E08C347F239F59BA",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "loans",
+      "signer": "0x475Ac102c8721388657B9dB32D8E9BD58d144746",
+      "nonce": "0x2",
+      "functionName": "build",
+      "args": [
+        "Starling-spell/perfect-catalog-table/1f30094b5b2232ac6c3ba2188215d715af5d95f9/fixtures/loan-cards.json",
+        "1713f67bffa03422608375462a4edfa0afbde4e2f63d5aa4c0d448577de89b5e"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x0add8b326a271f6ff3fc43cabc75e832ae7346fee177c1506d5b77de2d2b2f76",
+      "receipt": {
+        "hash": "0x0add8b326a271f6ff3fc43cabc75e832ae7346fee177c1506d5b77de2d2b2f76",
+        "address": "0xBA5b3c1FE89Ba88EC1a7a5d0E08C347F239F59BA",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0x475Ac102c8721388657B9dB32D8E9BD58d144746",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0xBA5b3c1FE89Ba88EC1a7a5d0E08C347F239F59BA",
+  "source": {
+    "address": "0xBA5b3c1FE89Ba88EC1a7a5d0E08C347F239F59BA",
+    "source_match": true,
+    "sha256": "c9a235b33e6e1e4864c3bd76bb30c54947221640c9112cbf4a38edfd60b7300c"
+  },
+  "tables": {
+    "cards": {
+      "header": {
+        "multi_record_buckets": 1,
+        "primary_seed": 0,
+        "record_count": 8,
+        "secondary_tables": 6,
+        "sha256": "06ee21fd1381234a10c052ac081c2e6114f6ff7f5268e9774f0bc7e7d9741012",
+        "total_slots": 14,
+        "url": "https://raw.githubusercontent.com/Starling-spell/perfect-catalog-table/1f30094b5b2232ac6c3ba2188215d715af5d95f9/fixtures/cards.json"
+      },
+      "results": {
+        "brass-compass": {
+          "bucket": 0,
+          "caption": "Survey compass with folding sight",
+          "key": "brass-compass",
+          "slot": 5
+        },
+        "linen-map": {
+          "bucket": 1,
+          "caption": "Hand-colored harbor plan",
+          "key": "linen-map",
+          "slot": 9
+        },
+        "oak-rule": {
+          "bucket": 2,
+          "caption": "Two-foot folding workshop rule",
+          "key": "oak-rule",
+          "slot": 10
+        },
+        "field-lens": {
+          "bucket": 0,
+          "caption": "Pocket lens with leather case",
+          "key": "field-lens",
+          "slot": 4
+        },
+        "tin-gauge": {
+          "bucket": 0,
+          "caption": "Notched sheet thickness gauge",
+          "key": "tin-gauge",
+          "slot": 6
+        },
+        "glazed-tile": {
+          "bucket": 6,
+          "caption": "Blue and white courtyard tile",
+          "key": "glazed-tile",
+          "slot": 12
+        },
+        "reed-pen": {
+          "bucket": 5,
+          "caption": "Split nib with cork cap",
+          "key": "reed-pen",
+          "slot": 11
+        },
+        "thread-spool": {
+          "bucket": 7,
+          "caption": "Waxed linen thread on a wood spool",
+          "key": "thread-spool",
+          "slot": 13
+        }
+      }
+    },
+    "loans": {
+      "header": {
+        "multi_record_buckets": 0,
+        "primary_seed": 0,
+        "record_count": 3,
+        "secondary_tables": 3,
+        "sha256": "1713f67bffa03422608375462a4edfa0afbde4e2f63d5aa4c0d448577de89b5e",
+        "total_slots": 3,
+        "url": "https://raw.githubusercontent.com/Starling-spell/perfect-catalog-table/1f30094b5b2232ac6c3ba2188215d715af5d95f9/fixtures/loan-cards.json"
+      },
+      "results": {
+        "linen-map": {
+          "bucket": 1,
+          "caption": "Harbor plan on loan to the reading room",
+          "key": "linen-map",
+          "slot": 1
+        },
+        "glazed-tile": {
+          "bucket": 0,
+          "caption": "Courtyard tile on loan to the ceramics exhibit",
+          "key": "glazed-tile",
+          "slot": 0
+        },
+        "wooden-case": {
+          "bucket": 2,
+          "caption": "Fitted map transport case",
+          "key": "wooden-case",
+          "slot": 2
+        }
+      }
+    }
+  },
+  "occupied_slot_miss": {
+    "key": "unknown-1",
+    "bucket": 2,
+    "slot": 10,
+    "result": {}
+  },
+  "verified": true
+}

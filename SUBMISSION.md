@@ -10,4 +10,6 @@ The contract uses a two-level perfect hash table. Keys can share a first-level b
 
 The synthetic eight-record fixture fits in 14 slots. Three records share one first-level bucket and occupy separate second-level slots. A second catalog contains an overlapping key with a different published caption, and each lookup returns the value for its own catalog digest.
 
-[GitHub](https://github.com/Starling-spell/perfect-catalog-table)
+StudioNet finalized the deployment and both builds. Live reads verified all 11 published records across the two catalogs, including the different captions for `linen-map`. A missing key mapped to an occupied slot and returned no match. GenVM lint and four direct tests passed.
+
+[GitHub](https://github.com/Starling-spell/perfect-catalog-table) · [StudioNet contract](https://explorer-studio.genlayer.com/address/0xBA5b3c1FE89Ba88EC1a7a5d0E08C347F239F59BA) · [Live verification](LIVE_PROOFS.md)

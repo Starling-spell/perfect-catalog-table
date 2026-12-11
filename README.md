@@ -13,3 +13,5 @@ python -m pip install -r requirements-dev.txt
 genvm-lint check contracts/PerfectCatalogTable.py
 python -m pytest tests -q
 ```
+
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0xBA5b3c1FE89Ba88EC1a7a5d0E08C347F239F59BA) · [Live verification](LIVE_PROOFS.md) · [Submission](SUBMISSION.md)
